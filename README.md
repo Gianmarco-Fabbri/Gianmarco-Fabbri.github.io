@@ -4,7 +4,7 @@ Personal website of Gianmarco Fabbri, M.Sc. Cybersecurity Engineering student at
 
 **Live:** https://gianmarco-fabbri.github.io/
 
-A single static HTML page with no build step: a fixed sidebar (photo, contacts, navigation) and a content column with About, Education, Experience, Projects and Skills. The layout is inspired by [Marios Kogias' academic website](https://github.com/marioskogias/marioskogias.github.io); the code is written from scratch.
+A single static HTML page with no build step: a fixed sidebar (photo, contacts, navigation) and a content column with About, Education, Experience, Projects and Skills.
 
 ## Structure
 
@@ -17,12 +17,6 @@ favicon.svg
 404.html                  # not-found page; sends old /it/ and /en/ links to the home page
 robots.txt, sitemap.xml
 ```
-
-## Editing
-
-- **Content:** edit `index.html` directly. Each project is a `<div class="project">` block inside `#projects`; copy one to add a new project.
-- **CV:** replace `docs/Gianmarco-Fabbri-CV.pdf` (the published version has no phone number).
-- **Last updated:** update the date in the footer of `index.html` and `<lastmod>` in `sitemap.xml`.
 
 ## Local preview
 
